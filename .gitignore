@@ -13,9 +13,6 @@ __pycache__/
 # Ignore Aggelos notebook
 AI_lab_SpecRecon_Aggelos.ipynb
 
-# Ignore README markdown
-README.md
-
 # Ignore Poggi experiment notebooks
 POGGI_EXPERIMENT_1*.ipynb
 
